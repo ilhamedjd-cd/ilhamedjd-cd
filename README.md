@@ -1,7 +1,9 @@
 # 👋 Bonjour
 
 🎓 Bachelor **AIS (Administrateur d'Infrastructures Sécurisées)** à La Plateforme_, Lille
+
 🏅 Certifiée **Cisco CyberOps Associate**
+
 🌐 Passionnée par le **réseau** et la **cybersécurité**
 
 ## 🎯 À propos
