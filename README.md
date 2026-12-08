@@ -33,5 +33,5 @@ J'ai découvert les bases de la cybersécurité lors de ma formation chez **Desc
 - [Pentest Web & Systèmes](./04-pentest-web-systemes)
 - [Détection d'incidents & logs (en cours)](./05-detection-incidents-logs)
 
-(Portfolio en cours de modification) 
+(Portfolio en cours de mise à jour) 
 > Tous les tests offensifs ont été réalisés dans des environnements contrôlés.
